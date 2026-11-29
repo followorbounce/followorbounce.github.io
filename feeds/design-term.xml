@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/design-term.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/design-term.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/"/>
-<updated>2026-11-28T00:00:00-08:00</updated>
+<updated>2026-11-29T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Readability</title>
+<id>tag:followorbounce.github.io,2026-11-29:design-term</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/readability"/>
+<published>2026-11-29T00:00:00-08:00</published>
+<updated>2026-11-29T00:00:00-08:00</updated>
+<summary>Whether continuous text can be comfortably read over a passage, a property of a full block of type rather than of single letterforms.</summary>
+</entry>
 <entry>
 <title>User Interface (UI)</title>
 <id>tag:followorbounce.github.io,2026-11-28:design-term</id>
@@ -239,13 +247,5 @@
 <published>2026-10-31T00:00:00-07:00</published>
 <updated>2026-10-31T00:00:00-07:00</updated>
 <summary>Juxtaposition of strongly opposing visual properties that sharpens the perceived identity of both.</summary>
-</entry>
-<entry>
-<title>Metaphor</title>
-<id>tag:followorbounce.github.io,2026-10-30:design-term</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/metaphor"/>
-<published>2026-10-30T00:00:00-07:00</published>
-<updated>2026-10-30T00:00:00-07:00</updated>
-<summary>A conceptual bridge in which one visual form is used to carry the meaning of another.</summary>
 </entry>
 </feed>
