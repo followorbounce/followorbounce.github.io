@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-11-30T00:00:00-08:00</updated>
+<updated>2026-12-01T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Surgeon’s Knot</title>
+<id>tag:followorbounce.github.io,2026-12-01:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/surgeons-knot/"/>
+<published>2026-12-01T00:00:00-08:00</published>
+<updated>2026-12-01T00:00:00-08:00</updated>
+<summary>A square knot with an extra twist in the first half. The double twist grips while you tie the second half, so the knot does not loosen in between.</summary>
+<content type="html">&lt;p&gt;A square knot with an extra twist in the first half. The double twist grips while you tie the second half, so the knot does not loosen in between.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Cross the two ends and twist them round each other twice.&lt;/li&gt;&lt;li&gt;Pull the double twist snug: it holds by itself.&lt;/li&gt;&lt;li&gt;Cross the ends the opposite way and twist them once.&lt;/li&gt;&lt;li&gt;Pull all four ends to tighten.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Sheepshank</title>
 <id>tag:followorbounce.github.io,2026-11-30:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-02T00:00:00-08:00</updated>
 <summary>The everyday knot for joining two ropes, including ropes of different thickness. The thicker or stiffer rope makes the bight; the thinner one wraps round it.</summary>
 <content type="html">&lt;p&gt;The everyday knot for joining two ropes, including ropes of different thickness. The thicker or stiffer rope makes the bight; the thinner one wraps round it.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Make a bight in the thicker rope (yellow).&lt;/li&gt;&lt;li&gt;Bring the thinner rope (blue) up through the bight from behind.&lt;/li&gt;&lt;li&gt;Take it round behind both legs of the bight.&lt;/li&gt;&lt;li&gt;Bring it across the front and tuck it under itself, not into the bight.&lt;/li&gt;&lt;li&gt;Hold the bight and pull the blue standing part to set the knot.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Surgeon’s Knot with Second Tuck</title>
-<id>tag:followorbounce.github.io,2026-11-01:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/surgeons-knot-second-tuck/"/>
-<published>2026-11-01T00:00:00-07:00</published>
-<updated>2026-11-01T00:00:00-07:00</updated>
-<summary>The surgeon’s knot with the extra twist in both halves. It is bulkier, but grips better still in slippery line.</summary>
-<content type="html">&lt;p&gt;The surgeon’s knot with the extra twist in both halves. It is bulkier, but grips better still in slippery line.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Cross the two ends and twist them round each other twice.&lt;/li&gt;&lt;li&gt;Pull the double twist snug.&lt;/li&gt;&lt;li&gt;Cross the ends the opposite way and twist them twice again.&lt;/li&gt;&lt;li&gt;Pull all four ends to tighten.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>

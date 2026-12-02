@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/emotion.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/emotion.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/"/>
-<updated>2026-11-30T00:00:00-08:00</updated>
+<updated>2026-12-01T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Attachment</title>
+<id>tag:followorbounce.github.io,2026-12-01:emotion</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/attachment"/>
+<published>2026-12-01T00:00:00-08:00</published>
+<updated>2026-12-01T00:00:00-08:00</updated>
+<summary>Security and bond rather than active positive feeling in the moment — you can be attached to someone you are currently angry at.</summary>
+</entry>
 <entry>
 <title>Resentment</title>
 <id>tag:followorbounce.github.io,2026-11-30:emotion</id>
@@ -239,13 +247,5 @@
 <published>2026-11-02T00:00:00-08:00</published>
 <updated>2026-11-02T00:00:00-08:00</updated>
 <summary>A sustained state of tension and worry without one clear, immediate object — diffuse, future-oriented, and cognitively elaborated, unlike Fear&#x27;s sharp present focus.</summary>
-</entry>
-<entry>
-<title>Rejection</title>
-<id>tag:followorbounce.github.io,2026-11-01:emotion</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/rejection"/>
-<published>2026-11-01T00:00:00-07:00</published>
-<updated>2026-11-01T00:00:00-07:00</updated>
-<summary>The painful appraisal of having been excluded or refused by someone whose acceptance mattered.</summary>
 </entry>
 </feed>
