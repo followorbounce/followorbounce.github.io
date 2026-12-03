@@ -5,9 +5,25 @@
 <id>https://followorbounce.github.io/feeds/emotion.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/emotion.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/"/>
-<updated>2026-12-01T00:00:00-08:00</updated>
+<updated>2026-12-03T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Trust</title>
+<id>tag:followorbounce.github.io,2026-12-03:emotion</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/trust"/>
+<published>2026-12-03T00:00:00-08:00</published>
+<updated>2026-12-03T00:00:00-08:00</updated>
+<summary>A settled expectation that another person or system will not cause harm, allowing reliance without constant vigilance.</summary>
+</entry>
+<entry>
+<title>Yearning</title>
+<id>tag:followorbounce.github.io,2026-12-02:emotion</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/yearning"/>
+<published>2026-12-02T00:00:00-08:00</published>
+<updated>2026-12-02T00:00:00-08:00</updated>
+<summary>Longing&#x27;s more intense, often bodily-felt register.</summary>
+</entry>
 <entry>
 <title>Attachment</title>
 <id>tag:followorbounce.github.io,2026-12-01:emotion</id>
@@ -231,21 +247,5 @@
 <published>2026-11-04T00:00:00-08:00</published>
 <updated>2026-11-04T00:00:00-08:00</updated>
 <summary>A brief orienting reaction to an unexpected event, valence-neutral until appraisal resolves it toward pleasant or unpleasant. Its status as a true emotion versus a pre-emotional reflex is genuinely disputed in the literature.</summary>
-</entry>
-<entry>
-<title>Antipathy</title>
-<id>tag:followorbounce.github.io,2026-11-03:emotion</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/antipathy"/>
-<published>2026-11-03T00:00:00-08:00</published>
-<updated>2026-11-03T00:00:00-08:00</updated>
-<summary>A settled dislike or aversion toward someone or something, milder and more passive than Hatred.</summary>
-</entry>
-<entry>
-<title>Anxiety</title>
-<id>tag:followorbounce.github.io,2026-11-02:emotion</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/anxiety"/>
-<published>2026-11-02T00:00:00-08:00</published>
-<updated>2026-11-02T00:00:00-08:00</updated>
-<summary>A sustained state of tension and worry without one clear, immediate object — diffuse, future-oriented, and cognitively elaborated, unlike Fear&#x27;s sharp present focus.</summary>
 </entry>
 </feed>

@@ -5,9 +5,27 @@
 <id>https://followorbounce.github.io/feeds/element.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/element.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt"/>
-<updated>2026-12-01T00:00:00-08:00</updated>
+<updated>2026-12-03T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Act as (Ac)</title>
+<id>tag:followorbounce.github.io,2026-12-03:element</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#act-as"/>
+<published>2026-12-03T00:00:00-08:00</published>
+<updated>2026-12-03T00:00:00-08:00</updated>
+<summary>A role for the model to take on, which sets its vocabulary, depth and point of view.</summary>
+<content type="html">&lt;p&gt;A role for the model to take on, which sets its vocabulary, depth and point of view.&lt;/p&gt;&lt;p&gt;Fixes the speaker&amp;#x27;s standpoint. Like choosing a perspective in an argument, it shapes which premises seem relevant and which words get used. It adds no knowledge or credentials.&lt;/p&gt;&lt;p&gt;Watch out: A role is a costume, not a qualification. A model playing a doctor is not a doctor, so check health, legal or money advice with a real one.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Analogies (An)</title>
+<id>tag:followorbounce.github.io,2026-12-02:element</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#analogies"/>
+<published>2026-12-02T00:00:00-08:00</published>
+<updated>2026-12-02T00:00:00-08:00</updated>
+<summary>A comparison with something familiar that helps explain something new.</summary>
+<content type="html">&lt;p&gt;A comparison with something familiar that helps explain something new.&lt;/p&gt;&lt;p&gt;An analogy maps the structure of a known case onto a new one. It explains and can suggest, but it never proves; test it by finding where it breaks.&lt;/p&gt;&lt;p&gt;Watch out: Every analogy breaks somewhere. Ask the model to say where its comparison stops working, so you do not carry the wrong part over.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Analogies (An)</title>
 <id>tag:followorbounce.github.io,2026-12-01:element</id>
@@ -259,23 +277,5 @@
 <updated>2026-11-04T00:00:00-08:00</updated>
 <summary>The shape of the answer: a list, a table, steps, an email or a short paragraph.</summary>
 <content type="html">&lt;p&gt;The shape of the answer: a list, a table, steps, an email or a short paragraph.&lt;/p&gt;&lt;p&gt;Format is a constraint on form, not content. It answers Grice&amp;#x27;s advice to be orderly: the same information is easier to check in a shape you can scan.&lt;/p&gt;&lt;p&gt;Watch out: A neat table can make guesses look like facts. Format makes an answer easier to read, not more reliable.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Format (Fm)</title>
-<id>tag:followorbounce.github.io,2026-11-03:element</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#format"/>
-<published>2026-11-03T00:00:00-08:00</published>
-<updated>2026-11-03T00:00:00-08:00</updated>
-<summary>The shape of the answer: a list, a table, steps, an email or a short paragraph.</summary>
-<content type="html">&lt;p&gt;The shape of the answer: a list, a table, steps, an email or a short paragraph.&lt;/p&gt;&lt;p&gt;Format is a constraint on form, not content. It answers Grice&amp;#x27;s advice to be orderly: the same information is easier to check in a shape you can scan.&lt;/p&gt;&lt;p&gt;Watch out: A neat table can make guesses look like facts. Format makes an answer easier to read, not more reliable.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Examples (Ex)</title>
-<id>tag:followorbounce.github.io,2026-11-02:element</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#examples"/>
-<published>2026-11-02T00:00:00-08:00</published>
-<updated>2026-11-02T00:00:00-08:00</updated>
-<summary>One or more samples of what a good answer looks like.</summary>
-<content type="html">&lt;p&gt;One or more samples of what a good answer looks like.&lt;/p&gt;&lt;p&gt;Examples work by induction: from a few cases the model infers a general pattern. Like any induction, the pattern it picks may not be the one you meant.&lt;/p&gt;&lt;p&gt;Watch out: Models can copy examples closely, including their accidents. If all your examples are food words, expect more food words. Vary them on purpose.&lt;/p&gt;</content>
 </entry>
 </feed>
