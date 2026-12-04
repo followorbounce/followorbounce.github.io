@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/element.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/element.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt"/>
-<updated>2026-12-03T00:00:00-08:00</updated>
+<updated>2026-12-04T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Counterarguments (Co)</title>
+<id>tag:followorbounce.github.io,2026-12-04:element</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#counterarguments"/>
+<published>2026-12-04T00:00:00-08:00</published>
+<updated>2026-12-04T00:00:00-08:00</updated>
+<summary>The strongest objections to an idea, so you can test it before relying on it.</summary>
+<content type="html">&lt;p&gt;The strongest objections to an idea, so you can test it before relying on it.&lt;/p&gt;&lt;p&gt;Popper&amp;#x27;s idea of falsification: try to refute an idea, not only confirm it. One counterexample can sink a general claim, and objections look for the weak spots.&lt;/p&gt;&lt;p&gt;Watch out: Models tend to agree with the person asking. If you never ask for objections, the lack of any is not evidence your idea is good.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Act as (Ac)</title>
 <id>tag:followorbounce.github.io,2026-12-03:element</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-05T00:00:00-08:00</updated>
 <summary>What the answer should cover, and what it should leave out.</summary>
 <content type="html">&lt;p&gt;What the answer should cover, and what it should leave out.&lt;/p&gt;&lt;p&gt;Scope sets the domain of discourse: the set of things the conversation is about. Claims are judged inside that domain, so a fuzzy domain gives fuzzy answers.&lt;/p&gt;&lt;p&gt;Watch out: A scope that is too narrow can hide what matters. Invite the model to flag anything important just outside your boundary.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Format (Fm)</title>
-<id>tag:followorbounce.github.io,2026-11-04:element</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#format"/>
-<published>2026-11-04T00:00:00-08:00</published>
-<updated>2026-11-04T00:00:00-08:00</updated>
-<summary>The shape of the answer: a list, a table, steps, an email or a short paragraph.</summary>
-<content type="html">&lt;p&gt;The shape of the answer: a list, a table, steps, an email or a short paragraph.&lt;/p&gt;&lt;p&gt;Format is a constraint on form, not content. It answers Grice&amp;#x27;s advice to be orderly: the same information is easier to check in a shape you can scan.&lt;/p&gt;&lt;p&gt;Watch out: A neat table can make guesses look like facts. Format makes an answer easier to read, not more reliable.&lt;/p&gt;</content>
 </entry>
 </feed>
