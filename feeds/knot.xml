@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-05T00:00:00-08:00</updated>
+<updated>2026-12-06T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Round Turn Bowline</title>
+<id>tag:followorbounce.github.io,2026-12-06:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/round-turn-bowline/"/>
+<published>2026-12-06T00:00:00-08:00</published>
+<updated>2026-12-06T00:00:00-08:00</updated>
+<summary>A bowline with the small loop taken twice round. The extra turn adds friction, so it holds better in stiff or slippery rope.</summary>
+<content type="html">&lt;p&gt;A bowline with the small loop taken twice round. The extra turn adds friction, so it holds better in stiff or slippery rope.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;The standing part runs up. Leave enough rope for the eye.&lt;/li&gt;&lt;li&gt;Make a small loop, with the eye side crossing over the standing part...&lt;/li&gt;&lt;li&gt;...and take it round a second time, beside the first, also over the standing part.&lt;/li&gt;&lt;li&gt;Let the rope hang to form the eye and bring the end back up.&lt;/li&gt;&lt;li&gt;Pass the end up through both turns of the small loop from behind.&lt;/li&gt;&lt;li&gt;Take it round behind the standing part.&lt;/li&gt;&lt;li&gt;Bring it back across the front and down through both turns, beside itself.&lt;/li&gt;&lt;li&gt;Hold the end against the eye and pull the standing part to set the knot.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Buntline Hitch</title>
 <id>tag:followorbounce.github.io,2026-12-05:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-07T00:00:00-08:00</updated>
 <summary>The simplest hitch: the end goes round the standing part and across itself. On its own it is not secure, but it is the building block of many hitches and the usual way to finish one.</summary>
 <content type="html">&lt;p&gt;The simplest hitch: the end goes round the standing part and across itself. On its own it is not secure, but it is the building block of many hitches and the usual way to finish one.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Pass the end through the ring from front to back.&lt;/li&gt;&lt;li&gt;Bring it down behind the standing part.&lt;/li&gt;&lt;li&gt;Bring it round to the front of the standing part.&lt;/li&gt;&lt;li&gt;Take it round the standing part and across over itself.&lt;/li&gt;&lt;li&gt;Pull the end snug against the standing part.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Three-Strand Flat Braid</title>
-<id>tag:followorbounce.github.io,2026-11-06:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/flat-braid-3/"/>
-<published>2026-11-06T00:00:00-08:00</published>
-<updated>2026-11-06T00:00:00-08:00</updated>
-<summary>A flat braid of 3 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.</summary>
-<content type="html">&lt;p&gt;A flat braid of 3 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Bind the strands together at the top and spread them flat. Bring the outer left strand to the middle, over-under the strands it passes.&lt;/li&gt;&lt;li&gt;Now the outer right strand to the middle, the same way. Then left again, then right.&lt;/li&gt;&lt;li&gt;Carry on alternating. Pull each strand snug as it reaches the middle.&lt;/li&gt;&lt;li&gt;Bind the strands together at the end.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
