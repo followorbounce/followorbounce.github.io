@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-07T00:00:00-08:00</updated>
+<updated>2026-12-08T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Water Knot</title>
+<id>tag:followorbounce.github.io,2026-12-08:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/water-knot/"/>
+<published>2026-12-08T00:00:00-08:00</published>
+<updated>2026-12-08T00:00:00-08:00</updated>
+<summary>An overhand knot in one end, followed back through in reverse by the other end. It is the standard way to join flat tape (webbing) into a sling, and works in rope too.</summary>
+<content type="html">&lt;p&gt;An overhand knot in one end, followed back through in reverse by the other end. It is the standard way to join flat tape (webbing) into a sling, and works in rope too.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Tie a loose overhand knot near the end of the yellow tape.&lt;/li&gt;&lt;li&gt;Feed the blue end in where the yellow end comes out, pointing the opposite way.&lt;/li&gt;&lt;li&gt;Follow the yellow path backwards, keeping the blue alongside it.&lt;/li&gt;&lt;li&gt;Finish tracing the knot. Both ends now lie beside the other’s standing part.&lt;/li&gt;&lt;li&gt;Pull all four parts tight. Leave tails a few fingers long.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Clinch Knot</title>
 <id>tag:followorbounce.github.io,2026-12-07:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-09T00:00:00-08:00</updated>
 <summary>A flat braid of 7 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.</summary>
 <content type="html">&lt;p&gt;A flat braid of 7 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Bind the strands together at the top and spread them flat. Bring the outer left strand to the middle, over-under the strands it passes.&lt;/li&gt;&lt;li&gt;Now the outer right strand to the middle, the same way. Then left again, then right.&lt;/li&gt;&lt;li&gt;Carry on alternating. Pull each strand snug as it reaches the middle.&lt;/li&gt;&lt;li&gt;Bind the strands together at the end.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Double Sheet Bend</title>
-<id>tag:followorbounce.github.io,2026-11-08:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/double-sheet-bend/"/>
-<published>2026-11-08T00:00:00-08:00</published>
-<updated>2026-11-08T00:00:00-08:00</updated>
-<summary>A sheet bend with a second turn of the thinner rope round the bight. Use it when the two ropes differ a lot in size, or when the rope is slippery.</summary>
-<content type="html">&lt;p&gt;A sheet bend with a second turn of the thinner rope round the bight. Use it when the two ropes differ a lot in size, or when the rope is slippery.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Make a bight in the thicker rope (yellow).&lt;/li&gt;&lt;li&gt;Bring the thinner rope (blue) up through the bight from behind.&lt;/li&gt;&lt;li&gt;Take it round behind both legs of the bight, then round a second time beside the first turn.&lt;/li&gt;&lt;li&gt;Bring it across the front and tuck it under itself both times, not into the bight.&lt;/li&gt;&lt;li&gt;Hold the bight and pull the blue standing part to set the knot.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
