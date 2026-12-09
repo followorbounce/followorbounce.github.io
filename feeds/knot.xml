@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-08T00:00:00-08:00</updated>
+<updated>2026-12-09T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Slipped Figure-Eight Knot</title>
+<id>tag:followorbounce.github.io,2026-12-09:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/slipped-figure-eight-knot/"/>
+<published>2026-12-09T00:00:00-08:00</published>
+<updated>2026-12-09T00:00:00-08:00</updated>
+<summary>A figure-eight finished with a bight, so a pull on the short end releases it. A stopper that is quick to tie and quicker to take out.</summary>
+<content type="html">&lt;p&gt;A figure-eight finished with a bight, so a pull on the short end releases it. A stopper that is quick to tie and quicker to take out.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Hold the standing part at the top. The working end hangs below.&lt;/li&gt;&lt;li&gt;Bring the end up and across the standing part to make a loop.&lt;/li&gt;&lt;li&gt;Carry it on round, behind the standing part.&lt;/li&gt;&lt;li&gt;Fold the end into a bight and push the bight down through the first loop.&lt;/li&gt;&lt;li&gt;Pull the bight and the standing part to tighten. A pull on the short end undoes it.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Water Knot</title>
 <id>tag:followorbounce.github.io,2026-12-08:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-10T00:00:00-08:00</updated>
 <summary>A flat braid of 3 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.</summary>
 <content type="html">&lt;p&gt;A flat braid of 3 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Bind the strands together at the top and spread them flat. Bring the outer left strand to the middle, over-under the strands it passes.&lt;/li&gt;&lt;li&gt;Now the outer right strand to the middle, the same way. Then left again, then right.&lt;/li&gt;&lt;li&gt;Carry on alternating. Pull each strand snug as it reaches the middle.&lt;/li&gt;&lt;li&gt;Bind the strands together at the end.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Seven-Strand Flat Braid</title>
-<id>tag:followorbounce.github.io,2026-11-09:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/flat-braid-7/"/>
-<published>2026-11-09T00:00:00-08:00</published>
-<updated>2026-11-09T00:00:00-08:00</updated>
-<summary>A flat braid of 7 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.</summary>
-<content type="html">&lt;p&gt;A flat braid of 7 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Bind the strands together at the top and spread them flat. Bring the outer left strand to the middle, over-under the strands it passes.&lt;/li&gt;&lt;li&gt;Now the outer right strand to the middle, the same way. Then left again, then right.&lt;/li&gt;&lt;li&gt;Carry on alternating. Pull each strand snug as it reaches the middle.&lt;/li&gt;&lt;li&gt;Bind the strands together at the end.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
