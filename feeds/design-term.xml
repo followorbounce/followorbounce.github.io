@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/design-term.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/design-term.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/"/>
-<updated>2026-12-10T00:00:00-08:00</updated>
+<updated>2026-12-11T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Asset</title>
+<id>tag:followorbounce.github.io,2026-12-11:design-term</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/asset"/>
+<published>2026-12-11T00:00:00-08:00</published>
+<updated>2026-12-11T00:00:00-08:00</updated>
+<summary>A single visual, typographic, or multimedia element used in the construction of a design project.</summary>
+</entry>
 <entry>
 <title>Graphic Design</title>
 <id>tag:followorbounce.github.io,2026-12-10:design-term</id>
@@ -239,13 +247,5 @@
 <published>2026-11-12T00:00:00-08:00</published>
 <updated>2026-11-12T00:00:00-08:00</updated>
 <summary>Animated visual elements used to convey information, narrative, or aesthetic expression over time.</summary>
-</entry>
-<entry>
-<title>Render</title>
-<id>tag:followorbounce.github.io,2026-11-11:design-term</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/render"/>
-<published>2026-11-11T00:00:00-08:00</published>
-<updated>2026-11-11T00:00:00-08:00</updated>
-<summary>The process of generating a final image or sequence from a digital file, incorporating lighting and physical properties.</summary>
 </entry>
 </feed>
