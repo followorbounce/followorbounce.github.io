@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-13T00:00:00-08:00</updated>
+<updated>2026-12-14T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Bow Knot</title>
+<id>tag:followorbounce.github.io,2026-12-14:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/bow-knot/"/>
+<published>2026-12-14T00:00:00-08:00</published>
+<updated>2026-12-14T00:00:00-08:00</updated>
+<summary>The knot on your shoes: a square knot with both ends slipped. Pulled tight it lies flat with the two loops sideways; pull either short end and it comes apart.</summary>
+<content type="html">&lt;p&gt;The knot on your shoes: a square knot with both ends slipped. Pulled tight it lies flat with the two loops sideways; pull either short end and it comes apart.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Make the first loop in the left-hand end (yellow): a bight, with a short end left over.&lt;/li&gt;&lt;li&gt;Bring the blue end over the base of that loop and under it.&lt;/li&gt;&lt;li&gt;Take it round the neck of the yellow loop.&lt;/li&gt;&lt;li&gt;Push a bight of the blue end through, under the upper leg and over the curve, to make the second loop.&lt;/li&gt;&lt;li&gt;Pull both loops outward to tighten. They should lie flat and sideways.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Rolling Hitch</title>
 <id>tag:followorbounce.github.io,2026-12-13:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-15T00:00:00-08:00</updated>
 <summary>A bight of rope dropped round a rail with both legs pulled through it. It is the standard way to fix a loop of cord or a sling to a ring, rail or harness.</summary>
 <content type="html">&lt;p&gt;A bight of rope dropped round a rail with both legs pulled through it. It is the standard way to fix a loop of cord or a sling to a ring, rail or harness.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;One leg hangs down behind the rail.&lt;/li&gt;&lt;li&gt;Going up, it climbs the back of the rail, comes over the top towards you, down the front and back under the rail.&lt;/li&gt;&lt;li&gt;Behind the rail it crosses behind both legs: this is the bight that holds them against the rail.&lt;/li&gt;&lt;li&gt;On the other side it comes forward under the rail, up the front, over the top, and down the back between the rail and the bight as the second leg.&lt;/li&gt;&lt;li&gt;Pull both legs and the bight closes on them. Tied with a bight it is quicker: put the bight round the rail and pull both legs through it.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Clinch Knot</title>
-<id>tag:followorbounce.github.io,2026-11-14:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/clinch-knot/"/>
-<published>2026-11-14T00:00:00-08:00</published>
-<updated>2026-11-14T00:00:00-08:00</updated>
-<summary>The classic way to tie line to a hook, lure or swivel: through the eye, five twists round the line, then back through the small loop by the eye.</summary>
-<content type="html">&lt;p&gt;The classic way to tie line to a hook, lure or swivel: through the eye, five twists round the line, then back through the small loop by the eye.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Pass the end of the line through the eye of the hook.&lt;/li&gt;&lt;li&gt;Bring it back up alongside the line.&lt;/li&gt;&lt;li&gt;Twist the end round the line five times, working away from the hook.&lt;/li&gt;&lt;li&gt;Bring the end back down and through the small loop just above the eye.&lt;/li&gt;&lt;li&gt;Wet it, then pull the line so the twists slide down onto the eye. Trim the end.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
