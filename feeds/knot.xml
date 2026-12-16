@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-14T00:00:00-08:00</updated>
+<updated>2026-12-15T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Half Hitch</title>
+<id>tag:followorbounce.github.io,2026-12-15:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/half-hitch/"/>
+<published>2026-12-15T00:00:00-08:00</published>
+<updated>2026-12-15T00:00:00-08:00</updated>
+<summary>The simplest hitch: the end goes round the standing part and across itself. On its own it is not secure, but it is the building block of many hitches and the usual way to finish one.</summary>
+<content type="html">&lt;p&gt;The simplest hitch: the end goes round the standing part and across itself. On its own it is not secure, but it is the building block of many hitches and the usual way to finish one.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Pass the end through the ring from front to back.&lt;/li&gt;&lt;li&gt;Bring it down behind the standing part.&lt;/li&gt;&lt;li&gt;Bring it round to the front of the standing part.&lt;/li&gt;&lt;li&gt;Take it round the standing part and across over itself.&lt;/li&gt;&lt;li&gt;Pull the end snug against the standing part.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Bow Knot</title>
 <id>tag:followorbounce.github.io,2026-12-14:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-16T00:00:00-08:00</updated>
 <summary>A woven band round a pole or rail. Followed round, the single rope crosses itself in a strict over-under pattern: 3 strands lie side by side all the way round (the leads) and the band has 4 scallops on each edge (the bights).</summary>
 <content type="html">&lt;p&gt;A woven band round a pole or rail. Followed round, the single rope crosses itself in a strict over-under pattern: 3 strands lie side by side all the way round (the leads) and the band has 4 scallops on each edge (the bights).&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Wrap the rope round the pole, starting the pattern: each time it meets another part of itself it goes over, then under, then over.&lt;/li&gt;&lt;li&gt;Keep following the pattern round. Rotate the pole as you go, so you always work on the front.&lt;/li&gt;&lt;li&gt;Keep the over-under strict. One wrong crossing changes the knot.&lt;/li&gt;&lt;li&gt;When the end meets the start, the band is complete. Lay the end alongside the start to follow the pattern round again.&lt;/li&gt;&lt;li&gt;Tighten gradually all round and tuck the ends under the band.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Cow Hitch</title>
-<id>tag:followorbounce.github.io,2026-11-15:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/cow-hitch/"/>
-<published>2026-11-15T00:00:00-08:00</published>
-<updated>2026-11-15T00:00:00-08:00</updated>
-<summary>A bight of rope dropped round a rail with both legs pulled through it. It is the standard way to fix a loop of cord or a sling to a ring, rail or harness.</summary>
-<content type="html">&lt;p&gt;A bight of rope dropped round a rail with both legs pulled through it. It is the standard way to fix a loop of cord or a sling to a ring, rail or harness.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;One leg hangs down behind the rail.&lt;/li&gt;&lt;li&gt;Going up, it climbs the back of the rail, comes over the top towards you, down the front and back under the rail.&lt;/li&gt;&lt;li&gt;Behind the rail it crosses behind both legs: this is the bight that holds them against the rail.&lt;/li&gt;&lt;li&gt;On the other side it comes forward under the rail, up the front, over the top, and down the back between the rail and the bight as the second leg.&lt;/li&gt;&lt;li&gt;Pull both legs and the bight closes on them. Tied with a bight it is quicker: put the bight round the rail and pull both legs through it.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
