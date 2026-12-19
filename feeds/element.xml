@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/element.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/element.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt"/>
-<updated>2026-12-18T00:00:00-08:00</updated>
+<updated>2026-12-19T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Quotes (Qu)</title>
+<id>tag:followorbounce.github.io,2026-12-19:element</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#quotes"/>
+<published>2026-12-19T00:00:00-08:00</published>
+<updated>2026-12-19T00:00:00-08:00</updated>
+<summary>Exact words from a real person or text, repeated word for word.</summary>
+<content type="html">&lt;p&gt;Exact words from a real person or text, repeated word for word.&lt;/p&gt;&lt;p&gt;A quotation is testimony: evidence that someone said something. It counts only if it is accurate and in context. A misquote is a false premise.&lt;/p&gt;&lt;p&gt;Watch out: Models can invent quotations or pin real ones on the wrong person. Paste the exact words yourself, or check any quote against a reliable original.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Audience (Au)</title>
 <id>tag:followorbounce.github.io,2026-12-18:element</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-20T00:00:00-08:00</updated>
 <summary>The shape of the answer: a list, a table, steps, an email or a short paragraph.</summary>
 <content type="html">&lt;p&gt;The shape of the answer: a list, a table, steps, an email or a short paragraph.&lt;/p&gt;&lt;p&gt;Format is a constraint on form, not content. It answers Grice&amp;#x27;s advice to be orderly: the same information is easier to check in a shape you can scan.&lt;/p&gt;&lt;p&gt;Watch out: A neat table can make guesses look like facts. Format makes an answer easier to read, not more reliable.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Points of view (Pv)</title>
-<id>tag:followorbounce.github.io,2026-11-19:element</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/logic-of-a-prompt#points-of-view"/>
-<published>2026-11-19T00:00:00-08:00</published>
-<updated>2026-11-19T00:00:00-08:00</updated>
-<summary>Other people&#x27;s perspectives the answer should consider, not only yours.</summary>
-<content type="html">&lt;p&gt;Other people&amp;#x27;s perspectives the answer should consider, not only yours.&lt;/p&gt;&lt;p&gt;Looking from several standpoints tests whether a conclusion holds for everyone affected. A premise that seems obvious from one side may be false or irrelevant from another.&lt;/p&gt;&lt;p&gt;Watch out: Listing views is not the same as weighing them. Two sides shown as equal can hide that one has much better evidence.&lt;/p&gt;</content>
 </entry>
 </feed>
