@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-19T00:00:00-08:00</updated>
+<updated>2026-12-20T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Multiple Overhand Knot</title>
+<id>tag:followorbounce.github.io,2026-12-20:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/multiple-overhand-knot/"/>
+<published>2026-12-20T00:00:00-08:00</published>
+<updated>2026-12-20T00:00:00-08:00</updated>
+<summary>An overhand knot with four or more turns. It forms a long, heavy barrel that adds weight to the end of a line and makes a striking decorative stopper.</summary>
+<content type="html">&lt;p&gt;An overhand knot with four or more turns. It forms a long, heavy barrel that adds weight to the end of a line and makes a striking decorative stopper.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Make a loop by taking the working end round and under the standing part.&lt;/li&gt;&lt;li&gt;Bring the end up behind the loop to its right-hand side.&lt;/li&gt;&lt;li&gt;Wrap the end four times round that side of the loop. Every wrap goes through the loop; keep the turns side by side.&lt;/li&gt;&lt;li&gt;Lead the end out from the last wrap.&lt;/li&gt;&lt;li&gt;Hold the wraps and pull both ends a little at a time. The loop closes up and the wraps roll into a smooth barrel.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Overhand Loop</title>
 <id>tag:followorbounce.github.io,2026-12-19:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-21T00:00:00-08:00</updated>
 <summary>A flat braid of 4 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.</summary>
 <content type="html">&lt;p&gt;A flat braid of 4 strands. Alternately from the left and the right, the outermost strand is brought to the middle, passing over and under the strands on its way.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Bind the strands together at the top and spread them flat. Bring the outer left strand to the middle, over-under the strands it passes.&lt;/li&gt;&lt;li&gt;Now the outer right strand to the middle, the same way. Then left again, then right.&lt;/li&gt;&lt;li&gt;Carry on alternating. Pull each strand snug as it reaches the middle.&lt;/li&gt;&lt;li&gt;Bind the strands together at the end.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Figure-Eight Knot</title>
-<id>tag:followorbounce.github.io,2026-11-20:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/figure-eight-knot/"/>
-<published>2026-11-20T00:00:00-08:00</published>
-<updated>2026-11-20T00:00:00-08:00</updated>
-<summary>The standard stopper. It is bulkier than the Overhand, harder to pull through a hole, and it can usually be undone even after a heavy load. Its shape makes it easy to check at a glance.</summary>
-<content type="html">&lt;p&gt;The standard stopper. It is bulkier than the Overhand, harder to pull through a hole, and it can usually be undone even after a heavy load. Its shape makes it easy to check at a glance.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Hold the standing part at the top. The working end hangs below and does all the moving.&lt;/li&gt;&lt;li&gt;Bring the end up and across the standing part to make a loop.&lt;/li&gt;&lt;li&gt;Carry the end on round, behind the standing part.&lt;/li&gt;&lt;li&gt;Bring it back down through the first loop.&lt;/li&gt;&lt;li&gt;Pull the end and the standing part apart to draw the knot into its figure-eight shape.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
