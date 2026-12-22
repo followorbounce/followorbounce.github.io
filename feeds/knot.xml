@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-21T00:00:00-08:00</updated>
+<updated>2026-12-22T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Round Turn and Two Half Hitches</title>
+<id>tag:followorbounce.github.io,2026-12-22:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/round-turn-two-half-hitches/"/>
+<published>2026-12-22T00:00:00-08:00</published>
+<updated>2026-12-22T00:00:00-08:00</updated>
+<summary>A round turn on a ring or post takes the load while you finish with two half hitches round the standing part. It is secure, and it can be untied even with the rope under strain.</summary>
+<content type="html">&lt;p&gt;A round turn on a ring or post takes the load while you finish with two half hitches round the standing part. It is secure, and it can be untied even with the rope under strain.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Pass the end through the ring from front to back.&lt;/li&gt;&lt;li&gt;Pass it through again, so the rope makes a full round turn on the ring.&lt;/li&gt;&lt;li&gt;Bring the end down behind the standing part and round to the front.&lt;/li&gt;&lt;li&gt;First half hitch: take the end round the standing part and across over itself.&lt;/li&gt;&lt;li&gt;Second half hitch, the same way, below the first. Tuck the end under.&lt;/li&gt;&lt;li&gt;Slide the half hitches up toward the ring and pull them snug.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Cow Hitch</title>
 <id>tag:followorbounce.github.io,2026-12-21:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-23T00:00:00-08:00</updated>
 <summary>An overhand knot with four or more turns. It forms a long, heavy barrel that adds weight to the end of a line and makes a striking decorative stopper.</summary>
 <content type="html">&lt;p&gt;An overhand knot with four or more turns. It forms a long, heavy barrel that adds weight to the end of a line and makes a striking decorative stopper.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Make a loop by taking the working end round and under the standing part.&lt;/li&gt;&lt;li&gt;Bring the end up behind the loop to its right-hand side.&lt;/li&gt;&lt;li&gt;Wrap the end four times round that side of the loop. Every wrap goes through the loop; keep the turns side by side.&lt;/li&gt;&lt;li&gt;Lead the end out from the last wrap.&lt;/li&gt;&lt;li&gt;Hold the wraps and pull both ends a little at a time. The loop closes up and the wraps roll into a smooth barrel.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Bow Knot</title>
-<id>tag:followorbounce.github.io,2026-11-22:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/bow-knot/"/>
-<published>2026-11-22T00:00:00-08:00</published>
-<updated>2026-11-22T00:00:00-08:00</updated>
-<summary>The knot on your shoes: a square knot with both ends slipped. Pulled tight it lies flat with the two loops sideways; pull either short end and it comes apart.</summary>
-<content type="html">&lt;p&gt;The knot on your shoes: a square knot with both ends slipped. Pulled tight it lies flat with the two loops sideways; pull either short end and it comes apart.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Make the first loop in the left-hand end (yellow): a bight, with a short end left over.&lt;/li&gt;&lt;li&gt;Bring the blue end over the base of that loop and under it.&lt;/li&gt;&lt;li&gt;Take it round the neck of the yellow loop.&lt;/li&gt;&lt;li&gt;Push a bight of the blue end through, under the upper leg and over the curve, to make the second loop.&lt;/li&gt;&lt;li&gt;Pull both loops outward to tighten. They should lie flat and sideways.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
