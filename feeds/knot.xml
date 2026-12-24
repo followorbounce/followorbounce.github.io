@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-23T00:00:00-08:00</updated>
+<updated>2026-12-24T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Flat Seizing</title>
+<id>tag:followorbounce.github.io,2026-12-24:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/seizing/"/>
+<published>2026-12-24T00:00:00-08:00</published>
+<updated>2026-12-24T00:00:00-08:00</updated>
+<summary>Binds two parts of rope side by side with twine: tight turns round both, then frapping turns between them to draw the turns tight. It makes a temporary eye, or holds an end back against its standing part.</summary>
+<content type="html">&lt;p&gt;Binds two parts of rope side by side with twine: tight turns round both, then frapping turns between them to draw the turns tight. It makes a temporary eye, or holds an end back against its standing part.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Lay the end of the twine in the groove between the two ropes.&lt;/li&gt;&lt;li&gt;Wrap tight turns round both ropes, over the end, side by side.&lt;/li&gt;&lt;li&gt;Take two frapping turns between the ropes, round all the turns, and pull them hard.&lt;/li&gt;&lt;li&gt;Finish the end off and trim it.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Five-Strand Flat Braid</title>
 <id>tag:followorbounce.github.io,2026-12-23:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-25T00:00:00-08:00</updated>
 <summary>A loop laid over the line with a spike or rod pushed through it: over the loop, under the line, over the loop. It gives you a handle to pull on a thin line, and vanishes the moment the spike is drawn out.</summary>
 <content type="html">&lt;p&gt;A loop laid over the line with a spike or rod pushed through it: over the loop, under the line, over the loop. It gives you a handle to pull on a thin line, and vanishes the moment the spike is drawn out.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Hold the line taut. Make a small loop in it and lay the loop over the line below.&lt;/li&gt;&lt;li&gt;Push the spike over the near side of the loop, under the line, and over the far side.&lt;/li&gt;&lt;li&gt;Pull the line against the spike. To release, slide the spike out.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Palomar Knot</title>
-<id>tag:followorbounce.github.io,2026-11-24:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/palomar-knot/"/>
-<published>2026-11-24T00:00:00-08:00</published>
-<updated>2026-11-24T00:00:00-08:00</updated>
-<summary>A strong knot for tying line to a hook: a bight goes through the eye, an overhand knot is tied with the doubled line, and the bight is passed over the hook so the knot closes round the shank.</summary>
-<content type="html">&lt;p&gt;A strong knot for tying line to a hook: a bight goes through the eye, an overhand knot is tied with the doubled line, and the bight is passed over the hook so the knot closes round the shank.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Double the line and push the bight through the eye of the hook.&lt;/li&gt;&lt;li&gt;Tie a loose overhand knot with the doubled line.&lt;/li&gt;&lt;li&gt;Pass the bight over the hook so it lies round the shank.&lt;/li&gt;&lt;li&gt;Pull the standing line and the tag together to close the knot on the eye.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
