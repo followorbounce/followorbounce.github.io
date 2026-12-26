@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-25T00:00:00-08:00</updated>
+<updated>2026-12-26T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Water Knot</title>
+<id>tag:followorbounce.github.io,2026-12-26:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/water-knot/"/>
+<published>2026-12-26T00:00:00-08:00</published>
+<updated>2026-12-26T00:00:00-08:00</updated>
+<summary>An overhand knot in one end, followed back through in reverse by the other end. It is the standard way to join flat tape (webbing) into a sling, and works in rope too.</summary>
+<content type="html">&lt;p&gt;An overhand knot in one end, followed back through in reverse by the other end. It is the standard way to join flat tape (webbing) into a sling, and works in rope too.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Tie a loose overhand knot near the end of the yellow tape.&lt;/li&gt;&lt;li&gt;Feed the blue end in where the yellow end comes out, pointing the opposite way.&lt;/li&gt;&lt;li&gt;Follow the yellow path backwards, keeping the blue alongside it.&lt;/li&gt;&lt;li&gt;Finish tracing the knot. Both ends now lie beside the other’s standing part.&lt;/li&gt;&lt;li&gt;Pull all four parts tight. Leave tails a few fingers long.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Constrictor Knot</title>
 <id>tag:followorbounce.github.io,2026-12-25:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-27T00:00:00-08:00</updated>
 <summary>An overhand knot with one extra turn. It makes a rounder, bulkier stopper that will not pull through a hole an overhand slips through, and it grips hard.</summary>
 <content type="html">&lt;p&gt;An overhand knot with one extra turn. It makes a rounder, bulkier stopper that will not pull through a hole an overhand slips through, and it grips hard.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Run the working end along beside the standing part.&lt;/li&gt;&lt;li&gt;Turn the end back on itself.&lt;/li&gt;&lt;li&gt;Wrap it twice round the standing part, working back along it.&lt;/li&gt;&lt;li&gt;Tuck the end back through the inside of both wraps, so it comes out past the turn.&lt;/li&gt;&lt;li&gt;Pull the end and the standing part so the wraps close up into a neat barrel.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Bowline with Stopper</title>
-<id>tag:followorbounce.github.io,2026-11-26:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/bowline-with-stopper/"/>
-<published>2026-11-26T00:00:00-08:00</published>
-<updated>2026-11-26T00:00:00-08:00</updated>
-<summary>A bowline with its tail tied in an overhand knot round the leg of the eye beside it, so the bowline cannot shake loose when it is not loaded.</summary>
-<content type="html">&lt;p&gt;A bowline with its tail tied in an overhand knot round the leg of the eye beside it, so the bowline cannot shake loose when it is not loaded.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Tie a bowline: the standing part runs up.&lt;/li&gt;&lt;li&gt;Make the small loop.&lt;/li&gt;&lt;li&gt;Form the eye.&lt;/li&gt;&lt;li&gt;Up through the small loop.&lt;/li&gt;&lt;li&gt;Round behind the standing part.&lt;/li&gt;&lt;li&gt;Back down through the small loop.&lt;/li&gt;&lt;li&gt;Take the tail round the leg of the eye beside it and tie an overhand knot.&lt;/li&gt;&lt;li&gt;Pull the overhand snug up against the bowline.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
