@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-26T00:00:00-08:00</updated>
+<updated>2026-12-27T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Marlinspike Hitch</title>
+<id>tag:followorbounce.github.io,2026-12-27:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/marlinspike-hitch/"/>
+<published>2026-12-27T00:00:00-08:00</published>
+<updated>2026-12-27T00:00:00-08:00</updated>
+<summary>A loop laid over the line with a spike or rod pushed through it: over the loop, under the line, over the loop. It gives you a handle to pull on a thin line, and vanishes the moment the spike is drawn out.</summary>
+<content type="html">&lt;p&gt;A loop laid over the line with a spike or rod pushed through it: over the loop, under the line, over the loop. It gives you a handle to pull on a thin line, and vanishes the moment the spike is drawn out.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Hold the line taut. Make a small loop in it and lay the loop over the line below.&lt;/li&gt;&lt;li&gt;Push the spike over the near side of the loop, under the line, and over the far side.&lt;/li&gt;&lt;li&gt;Pull the line against the spike. To release, slide the spike out.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Water Knot</title>
 <id>tag:followorbounce.github.io,2026-12-26:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-28T00:00:00-08:00</updated>
 <summary>A clinch knot with one extra tuck: after going through the small loop by the eye, the end goes back through the big loop it has just made. The tuck stops the knot slipping in thin or slippery line.</summary>
 <content type="html">&lt;p&gt;A clinch knot with one extra tuck: after going through the small loop by the eye, the end goes back through the big loop it has just made. The tuck stops the knot slipping in thin or slippery line.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Pass the end of the line through the eye of the hook.&lt;/li&gt;&lt;li&gt;Bring it back up alongside the line.&lt;/li&gt;&lt;li&gt;Twist the end round the line five times, working away from the hook.&lt;/li&gt;&lt;li&gt;Bring the end back down and through the small loop just above the eye.&lt;/li&gt;&lt;li&gt;Then tuck it back through the big loop you have just made.&lt;/li&gt;&lt;li&gt;Wet it and pull the line steadily so the twists close onto the eye. Trim the end.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Double Overhand Knot</title>
-<id>tag:followorbounce.github.io,2026-11-27:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/double-overhand-knot/"/>
-<published>2026-11-27T00:00:00-08:00</published>
-<updated>2026-11-27T00:00:00-08:00</updated>
-<summary>An overhand knot with one extra turn. It makes a rounder, bulkier stopper that will not pull through a hole an overhand slips through, and it grips hard.</summary>
-<content type="html">&lt;p&gt;An overhand knot with one extra turn. It makes a rounder, bulkier stopper that will not pull through a hole an overhand slips through, and it grips hard.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Run the working end along beside the standing part.&lt;/li&gt;&lt;li&gt;Turn the end back on itself.&lt;/li&gt;&lt;li&gt;Wrap it twice round the standing part, working back along it.&lt;/li&gt;&lt;li&gt;Tuck the end back through the inside of both wraps, so it comes out past the turn.&lt;/li&gt;&lt;li&gt;Pull the end and the standing part so the wraps close up into a neat barrel.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
