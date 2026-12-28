@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/emotion.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/emotion.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/"/>
-<updated>2026-12-27T00:00:00-08:00</updated>
+<updated>2026-12-28T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Sorrow</title>
+<id>tag:followorbounce.github.io,2026-12-28:emotion</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/sorrow"/>
+<published>2026-12-28T00:00:00-08:00</published>
+<updated>2026-12-28T00:00:00-08:00</updated>
+<summary>A quieter, more sustained register of Sadness, without Grief&#x27;s specific bereavement-related cause.</summary>
+</entry>
 <entry>
 <title>Indignation</title>
 <id>tag:followorbounce.github.io,2026-12-27:emotion</id>
@@ -239,13 +247,5 @@
 <published>2026-11-29T00:00:00-08:00</published>
 <updated>2026-11-29T00:00:00-08:00</updated>
 <summary>Repetitive, unresolved dwelling on a distressing thought or event, which sustains rather than processes the feeling behind it.</summary>
-</entry>
-<entry>
-<title>Absurdity</title>
-<id>tag:followorbounce.github.io,2026-11-28:emotion</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/absurdity"/>
-<published>2026-11-28T00:00:00-08:00</published>
-<updated>2026-11-28T00:00:00-08:00</updated>
-<summary>The felt clash between a search for meaning and a world that offers no confirming answer.</summary>
 </entry>
 </feed>

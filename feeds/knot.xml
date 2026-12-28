@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-27T00:00:00-08:00</updated>
+<updated>2026-12-28T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Stevedore Knot</title>
+<id>tag:followorbounce.github.io,2026-12-28:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/stevedore-knot/"/>
+<published>2026-12-28T00:00:00-08:00</published>
+<updated>2026-12-28T00:00:00-08:00</updated>
+<summary>A figure-eight with one more turn round the standing part. The result is a bigger stopper that is still easy to untie.</summary>
+<content type="html">&lt;p&gt;A figure-eight with one more turn round the standing part. The result is a bigger stopper that is still easy to untie.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Hold the standing part at the top. The working end hangs below.&lt;/li&gt;&lt;li&gt;Bring the end up and across the standing part to make a loop.&lt;/li&gt;&lt;li&gt;Take it round behind the standing part...&lt;/li&gt;&lt;li&gt;...and round once more, so it wraps the standing part twice.&lt;/li&gt;&lt;li&gt;Bring the end back down through the first loop.&lt;/li&gt;&lt;li&gt;Pull the end and the standing part to draw the knot up.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Marlinspike Hitch</title>
 <id>tag:followorbounce.github.io,2026-12-27:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-29T00:00:00-08:00</updated>
 <summary>A bowline with the small loop taken twice round. The extra turn adds friction, so it holds better in stiff or slippery rope.</summary>
 <content type="html">&lt;p&gt;A bowline with the small loop taken twice round. The extra turn adds friction, so it holds better in stiff or slippery rope.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;The standing part runs up. Leave enough rope for the eye.&lt;/li&gt;&lt;li&gt;Make a small loop, with the eye side crossing over the standing part...&lt;/li&gt;&lt;li&gt;...and take it round a second time, beside the first, also over the standing part.&lt;/li&gt;&lt;li&gt;Let the rope hang to form the eye and bring the end back up.&lt;/li&gt;&lt;li&gt;Pass the end up through both turns of the small loop from behind.&lt;/li&gt;&lt;li&gt;Take it round behind the standing part.&lt;/li&gt;&lt;li&gt;Bring it back across the front and down through both turns, beside itself.&lt;/li&gt;&lt;li&gt;Hold the end against the eye and pull the standing part to set the knot.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Improved Clinch Knot</title>
-<id>tag:followorbounce.github.io,2026-11-28:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/improved-clinch-knot/"/>
-<published>2026-11-28T00:00:00-08:00</published>
-<updated>2026-11-28T00:00:00-08:00</updated>
-<summary>A clinch knot with one extra tuck: after going through the small loop by the eye, the end goes back through the big loop it has just made. The tuck stops the knot slipping in thin or slippery line.</summary>
-<content type="html">&lt;p&gt;A clinch knot with one extra tuck: after going through the small loop by the eye, the end goes back through the big loop it has just made. The tuck stops the knot slipping in thin or slippery line.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Pass the end of the line through the eye of the hook.&lt;/li&gt;&lt;li&gt;Bring it back up alongside the line.&lt;/li&gt;&lt;li&gt;Twist the end round the line five times, working away from the hook.&lt;/li&gt;&lt;li&gt;Bring the end back down and through the small loop just above the eye.&lt;/li&gt;&lt;li&gt;Then tuck it back through the big loop you have just made.&lt;/li&gt;&lt;li&gt;Wet it and pull the line steadily so the twists close onto the eye. Trim the end.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>

@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/design-term.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/design-term.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/"/>
-<updated>2026-12-27T00:00:00-08:00</updated>
+<updated>2026-12-28T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>DPI</title>
+<id>tag:followorbounce.github.io,2026-12-28:design-term</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/dpi"/>
+<published>2026-12-28T00:00:00-08:00</published>
+<updated>2026-12-28T00:00:00-08:00</updated>
+<summary>Dots per inch — a measure of a print or output device&#x27;s resolution.</summary>
+</entry>
 <entry>
 <title>Semantics</title>
 <id>tag:followorbounce.github.io,2026-12-27:design-term</id>
@@ -239,13 +247,5 @@
 <published>2026-11-29T00:00:00-08:00</published>
 <updated>2026-11-29T00:00:00-08:00</updated>
 <summary>Whether continuous text can be comfortably read over a passage, a property of a full block of type rather than of single letterforms.</summary>
-</entry>
-<entry>
-<title>User Interface (UI)</title>
-<id>tag:followorbounce.github.io,2026-11-28:design-term</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/user-interface-ui"/>
-<published>2026-11-28T00:00:00-08:00</published>
-<updated>2026-11-28T00:00:00-08:00</updated>
-<summary>The design of the specific interactive elements through which a person engages with a digital system.</summary>
 </entry>
 </feed>
