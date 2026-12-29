@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2026-12-28T00:00:00-08:00</updated>
+<updated>2026-12-29T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Klemheist Knot</title>
+<id>tag:followorbounce.github.io,2026-12-29:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/klemheist/"/>
+<published>2026-12-29T00:00:00-08:00</published>
+<updated>2026-12-29T00:00:00-08:00</updated>
+<summary>A friction hitch tied with a loop of cord or tape. The loop is wound up round the main rope and the bottom end is passed through the top bight. It grips when pulled down and slides when pushed up, and works with tape as well as cord.</summary>
+<content type="html">&lt;p&gt;A friction hitch tied with a loop of cord or tape. The loop is wound up round the main rope and the bottom end is passed through the top bight. It grips when pulled down and slides when pushed up, and works with tape as well as cord.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;The main rope (blue) hangs straight down.&lt;/li&gt;&lt;li&gt;Hold a loop of cord (yellow) against the main rope.&lt;/li&gt;&lt;li&gt;Wind the loop up round the main rope, three or four turns, keeping the turns neat.&lt;/li&gt;&lt;li&gt;Leave a short bight at the top of the turns.&lt;/li&gt;&lt;li&gt;Pass the bottom end of the loop up through the top bight and pull it down.&lt;/li&gt;&lt;li&gt;Tighten the turns and load the cord downward.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Stevedore Knot</title>
 <id>tag:followorbounce.github.io,2026-12-28:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-11-30T00:00:00-08:00</updated>
 <summary>Shortens a rope without cutting it: the rope is folded into a Z and each end of the fold is held by a half hitch made in the standing part. It was also used to take a weak spot out of the load, by putting the damage in the middle strand of the fold.</summary>
 <content type="html">&lt;p&gt;Shortens a rope without cutting it: the rope is folded into a Z and each end of the fold is held by a half hitch made in the standing part. It was also used to take a weak spot out of the load, by putting the damage in the middle strand of the fold.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Fold the rope into a Z with three parallel strands.&lt;/li&gt;&lt;li&gt;At each end of the fold, make a half hitch in the standing part and drop it over the bight beside it.&lt;/li&gt;&lt;li&gt;Pull both standing parts to tighten the half hitches round the bights.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Round Turn Bowline</title>
-<id>tag:followorbounce.github.io,2026-11-29:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/round-turn-bowline/"/>
-<published>2026-11-29T00:00:00-08:00</published>
-<updated>2026-11-29T00:00:00-08:00</updated>
-<summary>A bowline with the small loop taken twice round. The extra turn adds friction, so it holds better in stiff or slippery rope.</summary>
-<content type="html">&lt;p&gt;A bowline with the small loop taken twice round. The extra turn adds friction, so it holds better in stiff or slippery rope.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;The standing part runs up. Leave enough rope for the eye.&lt;/li&gt;&lt;li&gt;Make a small loop, with the eye side crossing over the standing part...&lt;/li&gt;&lt;li&gt;...and take it round a second time, beside the first, also over the standing part.&lt;/li&gt;&lt;li&gt;Let the rope hang to form the eye and bring the end back up.&lt;/li&gt;&lt;li&gt;Pass the end up through both turns of the small loop from behind.&lt;/li&gt;&lt;li&gt;Take it round behind the standing part.&lt;/li&gt;&lt;li&gt;Bring it back across the front and down through both turns, beside itself.&lt;/li&gt;&lt;li&gt;Hold the end against the eye and pull the standing part to set the knot.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
