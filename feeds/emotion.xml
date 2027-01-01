@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/emotion.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/emotion.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/"/>
-<updated>2026-12-31T00:00:00-08:00</updated>
+<updated>2027-01-01T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Dread</title>
+<id>tag:followorbounce.github.io,2027-01-01:emotion</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/dread"/>
+<published>2027-01-01T00:00:00-08:00</published>
+<updated>2027-01-01T00:00:00-08:00</updated>
+<summary>Fear&#x27;s anticipatory register — the threat is specific and identified, only its timing is still to come.</summary>
+</entry>
 <entry>
 <title>Emotional Detachment</title>
 <id>tag:followorbounce.github.io,2026-12-31:emotion</id>
@@ -239,13 +247,5 @@
 <published>2026-12-03T00:00:00-08:00</published>
 <updated>2026-12-03T00:00:00-08:00</updated>
 <summary>A settled expectation that another person or system will not cause harm, allowing reliance without constant vigilance.</summary>
-</entry>
-<entry>
-<title>Yearning</title>
-<id>tag:followorbounce.github.io,2026-12-02:emotion</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-inner-experience/yearning"/>
-<published>2026-12-02T00:00:00-08:00</published>
-<updated>2026-12-02T00:00:00-08:00</updated>
-<summary>Longing&#x27;s more intense, often bodily-felt register.</summary>
 </entry>
 </feed>

@@ -5,9 +5,17 @@
 <id>https://followorbounce.github.io/feeds/design-term.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/design-term.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/"/>
-<updated>2026-12-31T00:00:00-08:00</updated>
+<updated>2027-01-01T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Silhouette</title>
+<id>tag:followorbounce.github.io,2027-01-01:design-term</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/silhouette"/>
+<published>2027-01-01T00:00:00-08:00</published>
+<updated>2027-01-01T00:00:00-08:00</updated>
+<summary>The flattened outline of a volumetric object, shown without internal depth, detail, or texture.</summary>
+</entry>
 <entry>
 <title>Affordance</title>
 <id>tag:followorbounce.github.io,2026-12-31:design-term</id>
@@ -239,13 +247,5 @@
 <published>2026-12-03T00:00:00-08:00</published>
 <updated>2026-12-03T00:00:00-08:00</updated>
 <summary>Distribution of visual weight across a composition that reads as stable, whether achieved through symmetry or through offsetting asymmetry.</summary>
-</entry>
-<entry>
-<title>Scale</title>
-<id>tag:followorbounce.github.io,2026-12-02:design-term</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/dictionary-of-design/scale"/>
-<published>2026-12-02T00:00:00-08:00</published>
-<updated>2026-12-02T00:00:00-08:00</updated>
-<summary>Perceived size, understood only through comparison against another object or a known reference, not as an absolute measure.</summary>
 </entry>
 </feed>
