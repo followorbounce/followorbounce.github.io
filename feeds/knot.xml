@@ -5,9 +5,18 @@
 <id>https://followorbounce.github.io/feeds/knot.xml</id>
 <link rel="self" type="application/atom+xml" href="https://followorbounce.github.io/feeds/knot.xml"/>
 <link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/"/>
-<updated>2027-01-01T00:00:00-08:00</updated>
+<updated>2027-01-02T00:00:00-08:00</updated>
 <author><name>Follow or Bounce</name><uri>https://followorbounce.github.io/</uri></author>
 <icon>https://followorbounce.github.io/assets/favicon.svg</icon>
+<entry>
+<title>Bowline with Stopper</title>
+<id>tag:followorbounce.github.io,2027-01-02:knot</id>
+<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/bowline-with-stopper/"/>
+<published>2027-01-02T00:00:00-08:00</published>
+<updated>2027-01-02T00:00:00-08:00</updated>
+<summary>A bowline with its tail tied in an overhand knot round the leg of the eye beside it, so the bowline cannot shake loose when it is not loaded.</summary>
+<content type="html">&lt;p&gt;A bowline with its tail tied in an overhand knot round the leg of the eye beside it, so the bowline cannot shake loose when it is not loaded.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Tie a bowline: the standing part runs up.&lt;/li&gt;&lt;li&gt;Make the small loop.&lt;/li&gt;&lt;li&gt;Form the eye.&lt;/li&gt;&lt;li&gt;Up through the small loop.&lt;/li&gt;&lt;li&gt;Round behind the standing part.&lt;/li&gt;&lt;li&gt;Back down through the small loop.&lt;/li&gt;&lt;li&gt;Take the tail round the leg of the eye beside it and tie an overhand knot.&lt;/li&gt;&lt;li&gt;Pull the overhand snug up against the bowline.&lt;/li&gt;&lt;/ol&gt;</content>
+</entry>
 <entry>
 <title>Clove Hitch</title>
 <id>tag:followorbounce.github.io,2027-01-01:knot</id>
@@ -268,14 +277,5 @@
 <updated>2026-12-04T00:00:00-08:00</updated>
 <summary>Shortens a rope without cutting it: the rope is folded into a Z and each end of the fold is held by a half hitch made in the standing part. It was also used to take a weak spot out of the load, by putting the damage in the middle strand of the fold.</summary>
 <content type="html">&lt;p&gt;Shortens a rope without cutting it: the rope is folded into a Z and each end of the fold is held by a half hitch made in the standing part. It was also used to take a weak spot out of the load, by putting the damage in the middle strand of the fold.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Fold the rope into a Z with three parallel strands.&lt;/li&gt;&lt;li&gt;At each end of the fold, make a half hitch in the standing part and drop it over the bight beside it.&lt;/li&gt;&lt;li&gt;Pull both standing parts to tighten the half hitches round the bights.&lt;/li&gt;&lt;/ol&gt;</content>
-</entry>
-<entry>
-<title>Turk’s Head (4 lead, 5 bight)</title>
-<id>tag:followorbounce.github.io,2026-12-03:knot</id>
-<link rel="alternate" type="text/html" href="https://followorbounce.github.io/knots/knots/turks-head-4l5b/"/>
-<published>2026-12-03T00:00:00-08:00</published>
-<updated>2026-12-03T00:00:00-08:00</updated>
-<summary>A woven band round a pole or rail. Followed round, the single rope crosses itself in a strict over-under pattern: 4 strands lie side by side all the way round (the leads) and the band has 5 scallops on each edge (the bights).</summary>
-<content type="html">&lt;p&gt;A woven band round a pole or rail. Followed round, the single rope crosses itself in a strict over-under pattern: 4 strands lie side by side all the way round (the leads) and the band has 5 scallops on each edge (the bights).&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Wrap the rope round the pole, starting the pattern: each time it meets another part of itself it goes over, then under, then over.&lt;/li&gt;&lt;li&gt;Keep following the pattern round. Rotate the pole as you go, so you always work on the front.&lt;/li&gt;&lt;li&gt;Keep the over-under strict. One wrong crossing changes the knot.&lt;/li&gt;&lt;li&gt;When the end meets the start, the band is complete. Lay the end alongside the start to follow the pattern round again.&lt;/li&gt;&lt;li&gt;Tighten gradually all round and tuck the ends under the band.&lt;/li&gt;&lt;/ol&gt;</content>
 </entry>
 </feed>
